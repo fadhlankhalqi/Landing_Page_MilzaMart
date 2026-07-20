@@ -1,0 +1,23 @@
+{
+  "name": "Milza Mart",
+  "short_name": "Milza Mart",
+  "description": "Landing page katalog promo dan pemesanan WhatsApp Milza Mart.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "logo-milza.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-belanja-milza.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

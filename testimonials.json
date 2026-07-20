@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ibu Indah",
+    "role": "Ibu Rumah Tangga",
+    "rating": 5,
+    "text": "Belanja di Milza Mart sangat menghemat waktu. Biasanya saya pesan lewat WhatsApp saat di kantor, sore pulang kerja barang belanjaan tinggal saya ambil. Barangnya lengkap dan segar-segar!",
+    "status": "approved"
+  },
+  {
+    "id": 2,
+    "name": "Bpk. Budi",
+    "role": "Wirausaha",
+    "rating": 5,
+    "text": "Harga promo di sini benar-benar murah meriah dibanding minimarket sebelah. Pelayanan kasirnya ramah, dan belanjaan disiapkan cepat sekali. Recommended banget buat belanja bulanan!",
+    "status": "approved"
+  },
+  {
+    "id": 3,
+    "name": "Riska Amelia",
+    "role": "Mahasiswi",
+    "rating": 5,
+    "text": "Sangat suka dengan fitur chatbot di landing page-nya, memudahkan saya tanya-tanya ketersediaan stok promo mingguan dengan cepat sebelum mampir ke toko fisiknya langsung.",
+    "status": "approved"
+  }
+]
